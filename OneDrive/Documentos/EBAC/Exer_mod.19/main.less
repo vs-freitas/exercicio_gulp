@@ -1,0 +1,122 @@
+// --- Variáveis de Estilo ---
+@primary-color: #3498db; // Azul principal
+@secondary-color: #2ecc71; // Verde secundário (para o modificador)
+@text-color: #333;
+@light-text-color: #7f8c8d;
+@background-color: #f4f4f4;
+@card-bg: #fff;
+@border-color: #ddd;
+@font-family: 'Roboto', sans-serif;
+
+// --- Estilos Base ---
+body {
+    background-color: @background-color;
+    font-family: @font-family;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    gap: 40px;
+    margin: 0;
+}
+
+// --- Bloco Principal: .card ---
+.card {
+    width: 300px;
+    border: 1px solid @border-color;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    background-color: @card-bg;
+    transition: transform 0.3s ease;
+
+    &:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+    }
+
+    // Elementos do Bloco
+    &__header {
+        height: 180px;
+        overflow: hidden;
+    }
+
+    &__image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    &__content {
+        padding: 20px;
+    }
+
+    &__title {
+        font-size: 1.5em;
+        color: @primary-color;
+        margin-top: 0;
+        margin-bottom: 10px;
+        font-weight: 700;
+    }
+
+    &__description {
+        color: @text-color;
+        font-size: 0.9em;
+        line-height: 1.4;
+        margin-bottom: 15px;
+    }
+
+    &__details {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 20px;
+        border-top: 1px solid @border-color;
+        padding-top: 10px;
+    }
+
+    &__info {
+        color: @light-text-color;
+        font-size: 0.8em;
+    }
+
+    &__button {
+        display: block;
+        padding: 10px;
+        background-color: @primary-color;
+        color: @card-bg;
+        text-align: center;
+        text-decoration: none;
+        border-radius: 4px;
+        font-weight: 700;
+        transition: background-color 0.2s;
+
+        &:hover {
+            background-color: darken(@primary-color, 10%);
+        }
+
+        // Modificador de Elemento: Botão Secundário
+        &--secondary {
+            background-color: @secondary-color;
+
+            &:hover {
+                background-color: darken(@secondary-color, 10%);
+            }
+        }
+    }
+    
+    // Modificador de Bloco: Card Secundário
+    &--secondary {
+        border-color: @secondary-color;
+
+        .card__title {
+            color: @secondary-color;
+        }
+
+        .card__button {
+            background-color: @secondary-color;
+            &:hover {
+                background-color: darken(@secondary-color, 10%);
+            }
+        }
+    }
+}

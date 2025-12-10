@@ -1,0 +1,91 @@
+body {
+  background-color: #f4f4f4;
+  font-family: 'Roboto', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  gap: 40px;
+  margin: 0;
+}
+.card {
+  width: 300px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  background-color: #fff;
+  transition: transform 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+.card__header {
+  height: 180px;
+  overflow: hidden;
+}
+.card__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.card__content {
+  padding: 20px;
+}
+.card__title {
+  font-size: 1.5em;
+  color: #3498db;
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+.card__description {
+  color: #333;
+  font-size: 0.9em;
+  line-height: 1.4;
+  margin-bottom: 15px;
+}
+.card__details {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  border-top: 1px solid #ddd;
+  padding-top: 10px;
+}
+.card__info {
+  color: #7f8c8d;
+  font-size: 0.8em;
+}
+.card__button {
+  display: block;
+  padding: 10px;
+  background-color: #3498db;
+  color: #fff;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: 700;
+  transition: background-color 0.2s;
+}
+.card__button:hover {
+  background-color: #217dbb;
+}
+.card__button--secondary {
+  background-color: #2ecc71;
+}
+.card__button--secondary:hover {
+  background-color: #25a25a;
+}
+.card--secondary {
+  border-color: #2ecc71;
+}
+.card--secondary .card__title {
+  color: #2ecc71;
+}
+.card--secondary .card__button {
+  background-color: #2ecc71;
+}
+.card--secondary .card__button:hover {
+  background-color: #25a25a;
+}
