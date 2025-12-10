@@ -1,0 +1,29 @@
+// ===================================
+// 2. ESTILOS BASE (Body e Container)
+// ===================================
+@import '_variaveis.less';
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: @fontePrincipal;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: @grey100;
+}
+
+.container{
+    width: 90%;
+    max-width: 400px; /* AGORA O CARTÃO É PEQUENO COMO UMA CALCULADORA */
+    padding: 20px;
+    background-color: @white;
+    border-radius: 12px; /* SEM O 180PX */
+    box-shadow: 0 10px 30px @sombraCartao;
+}
